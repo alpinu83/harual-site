@@ -27,7 +27,101 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
   <link rel="manifest" href="assets/manifest.webmanifest">
   <meta name="theme-color" content="#4B4FA8">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="assets/styles.css">
+  <style>
+.hm{--ink:#191B24;--sub:#4A4E5C;--mute:#7A7F8F;--line:#E8E3EF;--soft:#F4F1FA;--ind:#4B4FA8;--ind2:#3A3D8F;--vio:#8E57A6;color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.6;letter-spacing:-.01em}
+.hm a{color:inherit}
+.hm .hw{max-width:1120px;margin:0 auto;padding:0 24px}
+.hm-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 22px;border-radius:14px;font:inherit;font-size:16px;font-weight:700;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.hm-btn.pri{background:var(--ink);color:#fff}
+.hm-btn.pri:hover{background:#2B2E3B;color:#fff}
+.hm-btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.hm-btn.ghost:hover{background:var(--soft);color:var(--ink)}
+.hm-btn[aria-disabled=true]{cursor:default}
+.hm-gp svg{width:22px;height:22px;flex:none}
+.hm-gp .t{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
+.hm-gp .t small{font-size:11px;font-weight:600;opacity:.75}
+.hm-gp .t b{font-size:16px}
+.hm-hero{padding:56px 0 40px}
+.hm-hero .hw{display:grid;grid-template-columns:1.02fr 1fr;gap:48px;align-items:center}
+.hm-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--ind);background:#EEEFFB;border-radius:999px;padding:6px 12px}
+.hm-eyebrow i{width:7px;height:7px;border-radius:50%;background:#F5A623;display:block}
+.hm h1{font-size:clamp(34px,5vw,56px);line-height:1.18;letter-spacing:-.04em;margin:18px 0;font-weight:800;color:var(--ink)}
+.hm h1 em{font-style:normal;color:var(--ind)}
+.hm-lead{font-size:clamp(17px,1.6vw,19px);color:var(--sub);margin:0 0 28px;max-width:30em}
+.hm-cta{display:flex;gap:10px;flex-wrap:wrap}
+.hm-note{margin-top:14px;font-size:13px;color:var(--mute)}
+.hm-scene{position:relative;aspect-ratio:5/4;border-radius:28px;overflow:hidden;background:#BFE3F5 url(assets/pets/bg_day.webp) 50% 78%/cover;box-shadow:0 30px 60px -30px rgba(40,44,100,.45)}
+.hm-scene .p{position:absolute;bottom:0;height:var(--h);transform:translateX(-50%);filter:drop-shadow(0 10px 8px rgba(30,40,20,.25));z-index:2}
+.hm-scene .p img{height:100%;width:auto;max-width:none;animation:hmbob 3.2s ease-in-out infinite}
+.hm-scene .p:nth-child(3) img{animation-delay:-.6s}.hm-scene .p:nth-child(4) img{animation-delay:-1.3s}.hm-scene .p:nth-child(5) img{animation-delay:-2s}.hm-scene .p:nth-child(6) img{animation-delay:-2.6s}
+@keyframes hmbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hm-bubble{position:absolute;left:6%;top:7%;z-index:3;background:rgba(255,255,255,.92);border-radius:16px;padding:10px 14px;font-size:14px;font-weight:700;box-shadow:0 8px 24px -10px rgba(0,0,0,.25)}
+.hm-bubble small{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.hm-bubble b{color:#1F9D61}
+.hm-sec{padding:72px 0}
+.hm-k{font-size:14px;font-weight:800;color:var(--ind);letter-spacing:.02em}
+.hm h2{font-size:clamp(28px,3.4vw,40px);line-height:1.25;letter-spacing:-.035em;margin:10px 0 14px;font-weight:800;color:var(--ink)}
+.hm-desc{font-size:17px;color:var(--sub);margin:0;max-width:36em}
+.hm-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hm-story .hw{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hm-talk{display:flex;flex-direction:column;gap:10px}
+.hm-talk span{align-self:flex-start;background:var(--soft);border-radius:18px 18px 18px 6px;padding:12px 16px;font-size:17px;font-weight:600}
+.hm-talk span:nth-child(2){margin-left:24px}.hm-talk span:nth-child(3){margin-left:48px}
+.hm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.hm-f{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column}
+.hm-f .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:16px}
+.hm-f .ic svg{width:24px;height:24px}
+.hm-f h3{margin:0 0 8px;font-size:19px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;color:var(--ink)}
+.hm-f p{margin:0;color:var(--sub);font-size:15px;flex:1}
+.hm-more{margin-top:14px;font-size:14px;font-weight:700;color:var(--ind)!important;text-decoration:none}
+.hm-more:hover{text-decoration:underline}
+.hm-pro{font-size:11px;font-weight:800;color:#fff;background:var(--vio);border-radius:6px;padding:2px 6px;letter-spacing:.03em}
+.hm-pets{background:linear-gradient(180deg,#F4F2FF,rgba(255,248,236,0))}
+.hm-petrow{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+.hm-pc{background:#fff;border-radius:22px;padding:18px 14px;text-align:center;border:1px solid var(--line)}
+.hm-pc .im{height:132px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:10px}
+.hm-pc .im img{max-height:100%;width:auto}
+.hm-pc b{display:block;font-size:17px}
+.hm-pc small{display:block;color:var(--mute);font-size:13px;font-weight:600;margin-bottom:10px}
+.hm-pc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.hm-pc li{font-size:13px;font-weight:700;color:var(--ind2);background:#EEF0FF;border-radius:10px;padding:6px 8px}
+.hm-flow{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hm-flow span{font-size:14px;font-weight:700;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+.hm-flow i{font-style:normal;color:var(--mute);align-self:center}
+.hm-plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;max-width:860px}
+.hm-plan{border-radius:22px;padding:28px;border:1px solid var(--line);background:#fff}
+.hm-plan.p2{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hm-plan h3{margin:0 0 4px;font-size:20px;color:inherit}
+.hm-plan .pr{font-size:15px;font-weight:700;color:var(--mute);margin-bottom:16px}
+.hm-plan.p2 .pr{color:#C9CBE0}
+.hm-plan ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.hm-plan.p2 li{color:#E6E7F2}
+.hm-plan small{display:block;margin-top:14px;font-size:12px;color:#B9BBD0}
+.hm-safe{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.hm-safe div{background:var(--soft);border-radius:20px;padding:22px}
+.hm-safe b{display:block;font-size:17px;margin-bottom:6px}
+.hm-safe p{margin:0;color:var(--sub);font-size:14px}
+.hm-faq{max-width:820px;margin-top:28px}
+.hm-faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.hm-faq summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-size:17px;font-weight:700;position:relative}
+.hm-faq summary::-webkit-details-marker{display:none}
+.hm-faq summary::after{content:"";position:absolute;right:6px;top:26px;width:10px;height:10px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:.2s}
+.hm-faq details[open] summary::after{transform:rotate(-135deg);top:30px}
+.hm-faq details p{margin:0 0 18px;color:var(--sub);font-size:16px}
+.hm-final{padding:0 0 80px}
+.hm-final .box{background:linear-gradient(135deg,var(--ind),var(--vio));color:#fff;border-radius:28px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden;position:relative}
+.hm-final h2{margin:0 0 8px;color:#fff}
+.hm-final p{margin:0;opacity:.85}
+.hm-final p a{color:#fff}
+.hm-final .hm-btn.pri{background:#fff;color:var(--ink)}
+.hm-final img{position:absolute;right:28%;bottom:-6px;height:120px}
+@media (max-width:960px){.hm-grid{grid-template-columns:1fr 1fr}.hm-petrow{grid-template-columns:repeat(3,1fr)}.hm-safe{grid-template-columns:1fr 1fr}.hm-final img{display:none}}
+@media (max-width:760px){.hm-hero{padding:28px 0 24px}.hm-hero .hw{grid-template-columns:1fr;gap:28px}.hm-story .hw{grid-template-columns:1fr;gap:24px}.hm-sec{padding:52px 0}.hm-grid{grid-template-columns:1fr}.hm-petrow{grid-template-columns:1fr 1fr}.hm-plans{grid-template-columns:1fr}.hm-final .box{flex-direction:column;align-items:flex-start;padding:32px 24px}.hm-cta .hm-btn{flex:1 1 auto}}
+@media (max-width:420px){.hm .hw{padding:0 18px}.hm-safe{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.hm-scene .p img{animation:none}}
+</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -97,263 +191,108 @@
     </div>
   </header>
 
-  <main id="main">
-    <div class="wrap">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-grid">
-          <div>
-            <span class="status-pill" data-launch-status>출시 준비 중</span>
-            <h1 id="hero-title">숙제 채점과 오답노트, 하루알</h1>
-            <p class="hero-sub">숙제로 펫 키우는 공부 습관</p>
-            <p class="hero-lead">
-              “숙제 다 했니? 채점은? 틀린 건 다시 풀었어?”<br>
-              매일 저녁 하던 이 말을 줄이고 싶어서 만든 앱이에요. 초등학생 두 아이를 키우는 집에서 직접 쓰면서 다듬고 있어요.
-            </p>
-            <div class="hero-actions">
-              <a class="store-btn store-btn--hero" data-store-cta="hero" data-store-href="https://play.google.com/store/apps/details?id=kr.co.harual.app" role="link" aria-disabled="true" data-store-state="soon">
-                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-                  <path d="M3.6 2.4c-.36.38-.6.96-.6 1.72v15.76c0 .76.24 1.34.6 1.72l.1.08 8.83-8.83v-.2L3.7 2.32l-.1.08zm11.87 12.16l-2.94-2.94v-.24l2.94-2.94.07.04 3.49 1.98c1 .56 1 1.48 0 2.04l-3.49 1.98-.07.08zm-.36.36l-3.04-3.04-8.92 8.92c.33.35.87.39 1.48.04l10.48-5.92zm0-6.84L4.63 2.16c-.61-.35-1.15-.31-1.48.04l8.92 8.92 3.04-3.04z"/>
-                </svg>
-                <span class="store-btn-text">
-                  <span class="store-btn-sub" data-store-sub>Google Play · Android</span>
-                  <span class="store-btn-main" data-store-main>출시 준비 중</span>
-                </span>
-              </a>
-              <a class="btn-outline-light" href="#features">기능 자세히 보기</a>
-            </div>
-            <p class="hero-meta">Android 전용 (iOS 미지원) · 핵심 기능 무료 · 광고 없음 · 스토어 등록 준비 중</p>
-          </div>
+  <main id="main" class="hm">
+<section class="hm-hero"><div class="hw">
+ <div>
+  <span class="hm-eyebrow"><i></i><span data-launch-status>초등 숙제 앱 · 구글 플레이 출시 준비 중</span></span>
+  <h1>숙제 채점과 오답노트,<br><em>하루알</em>이 맡을게요</h1>
+  <p class="hm-lead">정답표만 넣어 두면 아이가 혼자 채점하고, 틀린 문제는 오답노트로 모여요. 숙제를 마칠 때마다 알이 깨어나 펫이 자라요.</p>
+  <div class="hm-cta" id="download">
+   <a class="hm-btn pri hm-gp" data-store-cta="hero" data-store-href="https://play.google.com/store/apps/details?id=kr.co.harual.app" role="link" aria-disabled="true" data-store-state="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1Z"/><path fill="#FBBC04" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.8 2.2c.9.5.9 1.7 0 2.2l-3.8 2.2Z"/><path fill="#4285F4" d="M16.7 8.7 13.4 12 3.6 2.2c.3-.2.8-.2 1.2 0l11.9 6.5Z"/><path fill="#EA4335" d="M16.7 15.3 4.8 21.8c-.4.2-.9.2-1.2 0l9.8-9.8 3.3 3.3Z"/></svg><span class="t"><small data-store-sub>출시 준비 중</small><b data-store-main>Google Play</b></span></a>
+   <a class="hm-btn ghost" href="#features">기능 둘러보기</a>
+  </div>
+  <p class="hm-note">안드로이드 폰과 태블릿용 · 광고 없음</p>
+ </div>
+ <div class="hm-scene" role="img" aria-label="숲 속에 모인 하루알 펫 다섯 마리">
+  <div class="hm-bubble"><small>수학 익힘 3쪽</small>12문제 중 <b>11개 정답</b></div>
+  <div class="p" style="left:16%;--h:42%"><img src="assets/pets/pet_unicorn_idle.webp" alt=""></div>
+  <div class="p" style="left:34%;--h:36%;bottom:4%"><img src="assets/pets/pet_polar_happy.webp" alt=""></div>
+  <div class="p" style="left:52%;--h:40%"><img src="assets/pets/pet_dragon_happy.webp" alt=""></div>
+  <div class="p" style="left:70%;--h:34%;bottom:5%"><img src="assets/pets/pet_owl_idle.webp" alt=""></div>
+  <div class="p" style="left:86%;--h:42%"><img src="assets/pets/pet_rabbit_happy.webp" alt=""></div>
+ </div>
+</div></section>
 
-          <div class="hero-visual">
-            <div class="hero-art-frame">
-              <img src="assets/icon-512.png" alt="별빛 아래 알에서 고개를 내민 하루알 부엉이 캐릭터" width="230" height="230">
-            </div>
-            <div class="hero-mini-pills" aria-label="핵심 특징">
-              <span>정답표 한 번 등록</span>
-              <span>틀린 문제 주말 복습</span>
-              <span>광고 없는 아이 화면</span>
-            </div>
-          </div>
-        </div>
-      </section>
+<section class="hm-sec hm-white hm-story"><div class="hw">
+ <div class="hm-talk"><span>숙제 다 했니?</span><span>채점은 했어?</span><span>틀린 건 다시 풀었고?</span></div>
+ <div>
+  <div class="hm-k">만든 이유</div>
+  <h2>매일 저녁 하던 이 말,<br>조금 줄여 보려고요</h2>
+  <p class="hm-desc">퇴근하고 숙제 확인까지 하려면 저녁이 짧아요. 초등학생 두 아이를 키우는 집에서 직접 쓰면서 다듬고 있어요. 부모는 덜 챙기고, 아이는 스스로 끝내는 쪽으로요.</p>
+ </div>
+</div></section>
 
-      <section class="section" aria-labelledby="flow-title">
-        <div class="section-head">
-          <span class="section-kicker">매일의 흐름</span>
-          <h2 id="flow-title">퇴근 후 채점부터 주말 오답 복습까지 한 줄로</h2>
-          <p>보호자가 정답표만 먼저 넣어 두면, 아이가 스스로 답을 입력해 채점하고 틀린 문제만 따로 모아 둘 수 있어요.</p>
-        </div>
-        <ol class="step-list">
-          <li class="step-item">
-            <span class="step-num">1</span>
-            <h3>정답표 한 번 넣기</h3>
-            <p>보호자 화면에서 교재와 쪽의 정답표를 넣어 둡니다. 정답 원본은 아이 기기에 내려가지 않아요.</p>
-          </li>
-          <li class="step-item">
-            <span class="step-num">2</span>
-            <h3>아이 혼자 바로 채점</h3>
-            <p>아이가 답을 칸에 쓰는 순간 맞았는지 알려 줍니다. 모양이 다른 분수·소수도 값을 보고 판단해요.</p>
-          </li>
-          <li class="step-item">
-            <span class="step-num">3</span>
-            <h3>틀린 문제만 오답노트</h3>
-            <p>채점이 끝나면 틀린 문제만 교재·쪽·번호와 함께 따로 모여 다음 주말에 다시 풀 수 있어요.</p>
-          </li>
-          <li class="step-item">
-            <span class="step-num">4</span>
-            <h3>달란트로 알 키우기</h3>
-            <p>숙제와 매일 미션을 마치면 달란트를 받고, 간식을 사 주면 알이 깨어나 펫으로 자랍니다.</p>
-          </li>
-        </ol>
-      </section>
+<section class="hm-sec" id="features"><div class="hw">
+ <div class="hm-k">기능</div>
+ <h2>숙제부터 생활 습관까지 한 앱에서</h2>
+ <p class="hm-desc">아이 화면은 크고 단순하게, 부모 화면은 몇 번만 누르면 끝나게 만들었어요.</p>
+ <div class="hm-grid">
+  <div class="hm-f"><div class="ic" style="background:#E8F7EF"><svg viewBox="0 0 24 24" fill="none" stroke="#1F9D61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div><h3>바로 채점 <span class="hm-pro">PRO</span></h3><p>정답표를 한 번 넣어 두면, 아이가 답을 칸에 쓰는 순간 맞았는지 알려 줘요. 2/4와 1/2처럼 모양만 다른 답도 값이 같으면 정답으로 봐요.</p><a class="hm-more" href="grading/">바로 채점 자세히 보기 ›</a></div>
+  <div class="hm-f"><div class="ic" style="background:#F3ECF7"><svg viewBox="0 0 24 24" fill="none" stroke="#8E57A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6 10 3.5h4L15.5 6"/></svg></div><h3>사진 채점 <span class="hm-pro">PRO</span></h3><p>푼 숙제를 사진으로 찍으면 아이가 쓴 마지막 답만 읽어 채점해요. 확실하지 않은 칸은 맞다고 하지 않고 부모님 확인으로 남겨요.</p><a class="hm-more" href="grading/">AI 사진 판독 안내 ›</a></div>
+  <div class="hm-f"><div class="ic" style="background:#FFF1E6"><svg viewBox="0 0 24 24" fill="none" stroke="#E07A1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h4"/></svg></div><h3>오답노트 <span class="hm-pro">PRO</span></h3><p>틀린 문제만 모아 두고 다시 풀게 해요. 교재 이름, 쪽수, 문제 번호가 그대로 남아요.</p><a class="hm-more" href="wrong-answer/">오답노트 자세히 보기 ›</a></div>
+  <div class="hm-f"><div class="ic" style="background:#EEF0FF"><svg viewBox="0 0 24 24" fill="none" stroke="#4B4FA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div><h3>미션과 추천 미션</h3><p>독서, 운동, 집안일 같은 미션을 직접 쓰거나 학년에 맞는 추천 목록에서 골라 주면 돼요.</p><a class="hm-more" href="pet/">미션과 달란트 ›</a></div>
+  <div class="hm-f"><div class="ic" style="background:#E7F4FC"><svg viewBox="0 0 24 24" fill="none" stroke="#2F86C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></div><h3>시간표와 학원 알림</h3><p>학원 시간을 넣어 두면 갈 시간에 알려 줘요. 놓치기 쉬운 아이를 위해 화면 전체로 크게 띄울 수도 있어요.</p></div>
+  <div class="hm-f"><div class="ic" style="background:#FDEBF1"><svg viewBox="0 0 24 24" fill="none" stroke="#D9487A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>가족톡과 보호자 초대</h3><p>엄마, 아빠, 할머니까지 보호자로 초대할 수 있어요. 아이는 계정 없이 6자리 코드로 자기 기기를 연결해요.</p><a class="hm-more" href="family/">가족 기능 자세히 보기 ›</a></div>
+ </div>
+</div></section>
 
-      <section id="features" class="section" aria-labelledby="features-title">
-        <div class="section-head">
-          <span class="section-kicker">주요 기능</span>
-          <h2 id="features-title">집에서 초등 숙제를 챙길 때 꼭 필요한 다섯 가지</h2>
-          <p>복잡한 기능 대신, 매일 저녁 숙제 시간에 실제로 손이 가는 다섯 가지에 집중했습니다.</p>
-        </div>
+<section class="hm-sec hm-pets" id="pets"><div class="hw">
+ <div class="hm-k">알에서 펫까지</div>
+ <h2>숙제를 끝내면 펫이 자라요</h2>
+ <p class="hm-desc">숙제와 미션을 마치면 달란트를 받아요. 달란트로 간식을 사 주면 알이 깨어나 펫으로 자라요. 펫은 저마다 특기가 있어서, 세 번 톡톡 누르면 보여 줘요.</p>
+ <div class="hm-flow"><span>숙제·미션 완료</span><i>›</i><span>달란트 받기</span><i>›</i><span>간식 주기</span><i>›</i><span>알이 깨어나요</span></div>
+ <div class="hm-petrow">
+   <div class="hm-pc"><div class="im"><img src="assets/pets/pet_rabbit_idle.webp" alt="토끼 콩이" loading="lazy" width="200" height="420"></div><b>콩이</b><small>토끼</small><ul><li>달에서 떡 찧기</li><li>깡총깡총</li></ul></div>
+   <div class="hm-pc"><div class="im"><img src="assets/pets/pet_dragon_idle.webp" alt="드래곤 용용" loading="lazy" width="200" height="420"></div><b>용용</b><small>드래곤</small><ul><li>불 뿜기</li><li>하늘 날기</li></ul></div>
+   <div class="hm-pc"><div class="im"><img src="assets/pets/pet_unicorn_idle.webp" alt="유니콘 루미" loading="lazy" width="200" height="420"></div><b>루미</b><small>유니콘</small><ul><li>무지개 쏘기</li><li>별 소나기</li></ul></div>
+   <div class="hm-pc"><div class="im"><img src="assets/pets/pet_owl_idle.webp" alt="부엉이 부부" loading="lazy" width="200" height="420"></div><b>부부</b><small>부엉이</small><ul><li>책 읽기</li><li>씨앗 먹기</li></ul></div>
+   <div class="hm-pc"><div class="im"><img src="assets/pets/pet_polar_idle.webp" alt="북극곰 눈송이" loading="lazy" width="200" height="420"></div><b>눈송이</b><small>북극곰</small><ul><li>북극 만들기</li><li>이글루 짓기</li></ul></div>
+ </div>
+ <p style="margin-top:18px"><a class="hm-more" href="pet/">알에서 펫까지 자세히 보기 ›</a></p>
+</div></section>
 
-        <div class="grid-2">
-          <article class="card card-feature">
-            <div>
-              <span class="card-badge">바로 채점</span>
-              <h3>정답표만 넣어 두면, 답을 쓰는 순간 채점</h3>
-              <p>정답표를 한 번 넣어 두면 아이가 답을 칸에 쓰는 순간 맞았는지 알려 줘요. 2/4와 1/2처럼 모양만 다른 답도 값이 같으면 정답으로 보고, 서술형이나 그림 문제는 부모 확인으로 넘겨 줍니다.</p>
-              <p class="card-muted">정답 원본은 서버에만 보관해 아이 기기에서 답을 미리 열어 볼 수 없고, 문제당 기회는 5회까지 서버가 셉니다.</p>
-              <div class="demo-box" aria-label="채점 예시">
-                <div class="demo-row"><span>정답 <strong>1/2</strong> · 아이 입력 <strong>2/4</strong></span><span class="pill-ok">같은 값 확인</span></div>
-                <div class="demo-row"><span>정답 <strong>2와 1/4</strong> · 아이 입력 <strong>9/4</strong></span><span class="pill-ok">같은 값 확인</span></div>
-                <div class="demo-row"><span>서술형 · 그림 · 풀이 참조 문제</span><span class="pill-warn">부모 확인</span></div>
-              </div>
-            </div>
-            <a class="more-link" href="grading/">바로 채점 자세히 보기 →</a>
-          </article>
+<section class="hm-sec" id="plans"><div class="hw">
+ <div class="hm-k">요금</div>
+ <h2>기본은 무료, 채점은 Pro</h2>
+ <p class="hm-desc">Pro는 7일 동안 무료로 써 보고 정할 수 있어요. 광고는 무료에도 Pro에도 없어요.</p>
+ <div class="hm-plans">
+  <div class="hm-plan"><h3>무료</h3><div class="pr">계속 무료</div><ul><li>숙제 체크</li><li>미션, 추천 미션</li><li>펫 키우기</li><li>시간표와 학원 알림</li><li>가족톡, 보호자 초대</li><li>미션 오답 리포트</li></ul></div>
+  <div class="hm-plan p2"><h3>하루알 Pro</h3><div class="pr">월 9,900원 · 7일 무료 체험</div><ul><li>바로 채점</li><li>아이별 채점 기회 설정</li><li>숙제 오답노트와 오답 리포트</li><li>AI 사진 판독 (사진 채점, 정답표 사진 읽기)</li></ul><small>결제는 구글 플레이에서 해요. AI 사진 판독은 준비 중이에요.</small></div>
+ </div>
+</div></section>
 
-          <article class="card card-feature">
-            <div>
-              <span class="card-badge">오답노트</span>
-              <h3>틀린 문제만 모아 두고, 다음 주말에 다시 풀기</h3>
-              <p>채점 후 틀린 문제만 자동으로 오답 목록에 모입니다. 매번 가위로 문제집을 오려 붙이거나 노트에 베껴 적지 않아도 교재 이름, 쪽수, 문제 번호가 그대로 남아요.</p>
-              <p class="card-muted">숙제 날짜를 뒤로 미뤄도 채점 기록과 오답 목록은 과제 기준으로 유지되며, 필요할 때 찍은 문제 사진은 찍은 기기 안에만 보관됩니다.</p>
-              <div class="demo-box" aria-label="오답노트 예시">
-                <div class="demo-row"><span>수학 익힘 · 42쪽 7번</span><span class="pill-warn">주말 다시 풀기</span></div>
-                <div class="demo-row"><span>연산 문제집 · 18쪽 12번</span><span class="pill-ok">복습 완료</span></div>
-              </div>
-            </div>
-            <a class="more-link" href="wrong-answer/">오답노트 자세히 보기 →</a>
-          </article>
+<section class="hm-sec hm-white" id="safety"><div class="hw">
+ <div class="hm-k">아이 정보와 안전</div>
+ <h2>아이가 쓰는 앱이라 더 조심했어요</h2>
+ <div class="hm-safe">
+  <div><b>광고 없음</b><p>아이 화면에도, 부모 화면에도 광고를 넣지 않아요.</p></div>
+  <div><b>최소한의 정보</b><p>아이는 이름(별명도 돼요)과 학년만 받아요.</p></div>
+  <div><b>사진은 기기에</b><p>사진은 찍은 기기에만 저장돼요. AI 판독 때만 잠깐 보내 읽고 서버에 남기지 않아요.</p></div>
+  <div><b>계정 없는 아이</b><p>아이는 이메일이나 계정 없이 6자리 코드로 연결해요.</p></div>
+ </div>
+ <p style="margin-top:18px"><a class="hm-more" href="safety/">아이 정보와 안전 자세히 보기 ›</a></p>
+</div></section>
 
-          <article class="card card-feature">
-            <div>
-              <span class="card-badge">알에서 펫까지</span>
-              <h3>숙제와 미션을 마치면 알이 깨어나 펫으로</h3>
-              <p>숙제와 매일 미션을 마치면 달란트를 받아요. 모아 둔 달란트로 간식을 사 주면 알이 조금씩 자라 깨어나고, 나만의 펫으로 성장합니다.</p>
-              <p class="card-muted">현금이나 기프티콘 같은 외부 보상이 아니라 앱 안에서 공부한 만큼 눈에 보이는 보상으로, 아이 스스로 책상에 앉는 흐름을 돕습니다.</p>
-              <div class="demo-box" aria-label="성장 흐름">
-                <div class="demo-row"><span>오늘 숙제·미션 완료</span><span class="pill-ok">달란트 적립</span></div>
-                <div class="demo-row"><span>간식 사 주기</span><span class="pill-ok">알 → 펫 성장</span></div>
-              </div>
-            </div>
-            <a class="more-link" href="pet/">알에서 펫까지 자세히 보기 →</a>
-          </article>
+<section class="hm-sec" id="faq-preview"><div class="hw">
+ <div class="hm-k">자주 묻는 질문</div>
+ <h2>궁금한 점</h2>
+ <div class="hm-faq">
+  <details><summary>언제 받을 수 있나요?</summary><p>구글 플레이 출시를 준비하고 있어요. 출시되면 이 페이지의 버튼에서 바로 받을 수 있어요.</p></details>
+  <details><summary>아이폰에서도 되나요?</summary><p>구글 플레이 안드로이드 앱을 먼저 준비하고 있어요. 애플 앱스토어 출시 일정은 아직 정해지지 않았어요.</p></details>
+  <details><summary>채점이 틀리면 어떡하죠?</summary><p>확실하지 않은 답은 맞다고 처리하지 않아요. 부모님 확인으로 남겨 두고, 판독이 헷갈린 경우는 채점 기회도 줄지 않아요.</p></details>
+  <details><summary>아이가 답을 찍어서 맞히면요?</summary><p>다시 채점할 수 있는 횟수를 아이별로 1번, 3번, 5번, 제한 없음 중에서 고를 수 있어요. 기본은 5번이에요.</p></details>
+  <details><summary>아이 휴대폰이 없어도 되나요?</summary><p>네. 보호자 폰에서 아이 모드로 바꿔 쓸 수 있고, 나갈 때는 부모 PIN을 입력해요.</p></details>
+  <details><summary>광고가 있나요?</summary><p>없어요. 기본 기능은 무료이고, 채점 같은 Pro 기능만 구독으로 운영해요.</p></details>
+ </div>
+ <p style="margin-top:18px"><a class="hm-more" href="faq/">자주 묻는 질문 전체 보기 ›</a></p>
+</div></section>
 
-          <article class="card card-feature">
-            <div>
-              <span class="card-badge">가족이 함께</span>
-              <h3>보호자 초대와 6자리 기기 연결, 부모 폰 아이 모드</h3>
-              <p>엄마, 아빠, 할머니까지 보호자를 최대 4명 초대해 숙제 현황을 함께 볼 수 있어요. 아이는 계정을 만들지 않고 6자리 코드로 자기 기기를 연결합니다.</p>
-              <p class="card-muted">아이 전용 휴대폰이 없어도 보호자 폰에서 ‘아이 모드’로 바꿔 쓸 수 있고(나갈 때 부모 PIN), 공용 태블릿 한 대에 여러 아이를 연결하는 것도 지원해요.</p>
-              <div class="demo-box" aria-label="기기 연결 예시">
-                <div class="demo-row"><span>자녀 기기 1회용 연결 코드 (24시간)</span><span class="code-sample">482 917</span></div>
-                <div class="demo-row"><span>보호자 폰에서 바로 쓰기</span><span class="pill-ok">아이 모드 + 부모 PIN</span></div>
-              </div>
-            </div>
-            <a class="more-link" href="family/">가족 기능 자세히 보기 →</a>
-          </article>
-        </div>
-
-        <article class="card" style="margin-top: 18px;">
-          <span class="card-badge">아이 정보와 안전</span>
-          <h3>광고 없음, 최소 정보만, 사진은 기기 안에만</h3>
-          <p>하루알에는 광고가 없고 광고 추적 식별자(AD_ID)도 쓰지 않습니다. 아이 화면에는 외부 링크나 결제 버튼이 없어 실수로 눌릴 걱정이 없어요. 아이 정보는 이름(별명 가능)과 학년만 받으며, 학교·주소·연락처·위치·얼굴 정보는 받지 않습니다.</p>
-          <p class="card-muted">숙제와 오답 사진은 찍은 기기 안에만 저장됩니다. 2차 AI 사진 판독을 쓸 때만 보호자의 별도 동의를 받아 잠깐 전송해 글자만 읽고, 회사 서버에는 저장하거나 기록에 남기지 않습니다.</p>
-          <a class="more-link" href="safety/">아이 정보와 안전 자세히 보기 →</a>
-        </article>
-      </section>
-
-      <section class="section" aria-labelledby="plan-title">
-        <div class="section-head">
-          <span class="section-kicker">이용 안내</span>
-          <h2 id="plan-title">지원 기기와 요금 구성</h2>
-          <p>구글 플레이 안드로이드 앱으로 준비하고 있으며, 매일 쓰는 핵심 기능은 무료로 제공합니다.</p>
-        </div>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>구분</th>
-                <th>무료 핵심 (1차 출시 기준)</th>
-                <th>Pro 구독 (2차 준비 중)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>요금</strong></td>
-                <td>무료 (광고 없음)</td>
-                <td>월 9,900원 / 연 99,000원 (구글 플레이 결제)</td>
-              </tr>
-              <tr>
-                <td><strong>지원 플랫폼</strong></td>
-                <td>Android (Google Play 전용 · iOS 미지원)</td>
-                <td>Android (Google Play 전용)</td>
-              </tr>
-              <tr>
-                <td><strong>자녀 등록 수</strong></td>
-                <td>자녀 2명까지 (보호자 최대 4명)</td>
-                <td>자녀 최대 5명까지 (구독 종료 시 3~5번째 기록은 읽기 전용 유지)</td>
-              </tr>
-              <tr>
-                <td><strong>주요 기능</strong></td>
-                <td>숙제 관리, 정답표 직접 등록·바로 채점, 오답노트, 매일 미션, 알·펫 키우기, 가족톡·알림</td>
-                <td>무료 기능 전체 + 진도표·정답표 사진 읽기, 사진 답 읽기, 오답 위치 찾기 (AI 사진 판독)</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="card-muted" style="margin-top: 8px;">※ 현재 구글 플레이 스토어 등록(사업자 D-U-N-S 확인 포함)을 준비 중입니다. 출시 일정이 확정되면 이 페이지에 바로 안내합니다.</p>
-      </section>
-
-      <section class="section" aria-labelledby="home-faq-title">
-        <div class="section-head">
-          <span class="section-kicker">자주 묻는 질문</span>
-          <h2 id="home-faq-title">학부모님이 자주 궁금해하는 점</h2>
-          <p>아이 휴대폰이 꼭 필요한지, 광고나 개인정보는 괜찮은지 먼저 확인해 보세요.</p>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item">
-            <summary>아이도 휴대폰이 있어야 하나요?</summary>
-            <div class="faq-body">
-              <p>아니요, 아이 전용 휴대폰이 없어도 쓸 수 있어요. 보호자 폰에서 <strong>아이 모드</strong>로 바꿔 아이 화면을 열어 주고, 아이 화면에서 나갈 때는 부모 PIN을 입력하는 방식입니다.</p>
-              <p>집에서 같이 쓰는 공용 태블릿 한 대에 여러 아이를 연결해 “누가 공부해요?” 화면에서 골라 쓰는 것도 가능하고, 아이 기기가 따로 있다면 계정 없이 6자리 코드로 연결하면 됩니다.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>채점은 누가 하나요? 2/4처럼 모양이 다른 답도 맞나요?</summary>
-            <div class="faq-body">
-              <p>보호자가 정답표를 한 번 넣어 두면, 아이가 답을 칸에 쓰는 순간 앱이 서버에서 바로 채점해 결과만 보여 줍니다. 2/4와 1/2, 9/4와 2와 1/4처럼 모양만 달라도 값이 같으면 확인해 주며, 서술형·그림 문제는 부모 확인으로 넘겨 보호자가 판단할 수 있게 합니다.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>아이도 회원가입을 해야 하나요? 광고는 없나요?</summary>
-            <div class="faq-body">
-              <p>아이는 회원가입을 하지 않습니다. 만 19세 이상 보호자가 구글 또는 카카오 계정으로 가입한 뒤 법정대리인 동의를 거쳐 아이 이름(별명 가능)과 학년만 등록합니다. 서비스에는 광고가 전혀 없고 아이 화면에 외부 링크나 결제도 두지 않습니다.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>아이폰(iOS)에서도 쓸 수 있나요?</summary>
-            <div class="faq-body">
-              <p>현재는 구글 플레이 안드로이드 앱만 준비하고 있습니다. iOS(아이폰·아이패드) 버전은 지원하지 않습니다.</p>
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>요금이 있나요? 언제 출시되나요?</summary>
-            <div class="faq-body">
-              <p>정답표 채점, 오답노트, 펫 키우기, 자녀 2명 등록 등 핵심 기능은 무료입니다. AI 사진 판독과 자녀 최대 5명 등록이 들어가는 Pro 구독(월 9,900원 / 연 99,000원)은 2차로 준비하고 있습니다. 현재 스토어 출시를 준비 중이며 정확한 일정은 확정되는 대로 안내하겠습니다.</p>
-            </div>
-          </details>
-        </div>
-
-        <p style="margin-top: 16px;">
-          <a class="more-link" href="faq/">자주 묻는 질문 12개 모두 보기 →</a>
-        </p>
-      </section>
-
-      <section class="section" aria-labelledby="download-title">
-        <div class="cta-band">
-          <div>
-            <h2 id="download-title">구글 플레이 출시를 준비하고 있습니다</h2>
-            <p>출시 소식 확인이나 궁금한 점은 <a href="mailto:harual.app@gmail.com">harual.app@gmail.com</a>으로 편하게 보내 주세요.</p>
-          </div>
-          <a class="store-btn store-btn--card" data-store-cta="bottom" data-store-href="https://play.google.com/store/apps/details?id=kr.co.harual.app" role="link" aria-disabled="true" data-store-state="soon">
-            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
-              <path d="M3.6 2.4c-.36.38-.6.96-.6 1.72v15.76c0 .76.24 1.34.6 1.72l.1.08 8.83-8.83v-.2L3.7 2.32l-.1.08zm11.87 12.16l-2.94-2.94v-.24l2.94-2.94.07.04 3.49 1.98c1 .56 1 1.48 0 2.04l-3.49 1.98-.07.08zm-.36.36l-3.04-3.04-8.92 8.92c.33.35.87.39 1.48.04l10.48-5.92zm0-6.84L4.63 2.16c-.61-.35-1.15-.31-1.48.04l8.92 8.92 3.04-3.04z"/>
-            </svg>
-            <span class="store-btn-text">
-              <span class="store-btn-sub" data-store-sub>Google Play · Android</span>
-              <span class="store-btn-main" data-store-main>출시 준비 중</span>
-            </span>
-          </a>
-        </div>
-      </section>
-    </div>
-  </main>
+<div class="hm-final"><div class="hw"><div class="box">
+ <div><h2>오늘 숙제, 하루알로 끝내 볼까요</h2><p>출시 소식과 문의는 <a href="mailto:harual.app@gmail.com">harual.app@gmail.com</a></p></div>
+ <img src="assets/pets/pet_rabbit_happy.webp" alt="" loading="lazy">
+ <a class="hm-btn pri hm-gp" data-store-cta="card" data-store-href="https://play.google.com/store/apps/details?id=kr.co.harual.app" role="link" aria-disabled="true" data-store-state="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1Z"/><path fill="#FBBC04" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.8 2.2c.9.5.9 1.7 0 2.2l-3.8 2.2Z"/><path fill="#4285F4" d="M16.7 8.7 13.4 12 3.6 2.2c.3-.2.8-.2 1.2 0l11.9 6.5Z"/><path fill="#EA4335" d="M16.7 15.3 4.8 21.8c-.4.2-.9.2-1.2 0l9.8-9.8 3.3 3.3Z"/></svg><span class="t"><small data-store-sub>출시 준비 중</small><b data-store-main>Google Play</b></span></a>
+</div></div></div>
+</main>
 
   <footer class="site-footer">
     <div class="footer-inner">
